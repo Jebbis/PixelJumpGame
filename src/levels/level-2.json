@@ -1,0 +1,26 @@
+{
+    "id": "the_gap",
+    "name": "The Gap",
+    "editorPixels": [
+        {
+            "x": 10,
+            "y": 190,
+            "type": "editor"
+        },
+        {
+            "x": 11,
+            "y": 190,
+            "type": "editor"
+        }
+    ],
+    "spawnPoint": {
+        "x": 150,
+        "y": 1880
+    },
+    "goalArea": {
+        "x": 350,
+        "y": 30,
+        "width": 100,
+        "height": 50
+    }
+}
